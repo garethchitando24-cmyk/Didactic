@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alistair Home Renovation & Garden Solutions</title>
+
+<meta name="description" content="Professional building, paving, pools and artificial grass services in Cape Town. Free quotes available.">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{line-height:1.6;color:#333;}
+
+/* NAVBAR */
+header{
+  background:#111;
+  color:#fff;
+  padding:15px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav a{
+  color:#fff;
+  margin-left:18px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{color:#ff9800;}
+
+/* HERO */
+.hero{
+  background:url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover no-repeat;
+  height:85vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+.hero-box{
+  background:rgba(0,0,0,0.65);
+  padding:40px;
+  border-radius:10px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 28px;
+  background:#ff9800;
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+}
+
+/* SERVICES */
+.services{
+  padding:60px 25px;
+  background:#f4f4f4;
+  text-align:center;
+}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:8px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+.gallery{
+  padding:60px 25px;
+  text-align:center;
+}
+
+.gallery-grid{
+  margin-top:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:8px;
+}
+
+/* FORM */
+.contact{
+  background:#111;
+  color:#fff;
+  padding:60px 25px;
+  text-align:center;
+}
+
+form{
+  max-width:500px;
+  margin:25px auto;
+}
+
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  border-radius:5px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#ff9800;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:50px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+footer{
+  background:#000;
+  color:#aaa;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Alistair Home Renovation</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-box">
+    <h1>Quality Construction in Cape Town</h1>
+    <p>Building • Paving • Pools • Artificial Grass</p>
+    <a href="#contact" class="btn">Get Free Quote</a>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="card"><h3>Building</h3></div>
+    <div class="card"><h3>Artificial Grass</h3></div>
+    <div class="card"><h3>Paving</h3></div>
+    <div class="card"><h3>Swimming Pools</h3></div>
+    <div class="card"><h3>Shade Ports</h3></div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <h2>Recent Projects</h2>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+    <img src="https://images.unsplash.com/photo-1590479773265-7464e5d48118">
+    <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6">
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Request a Free Quote</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea rows="4" placeholder="What work do you need?"></textarea>
+    <button type="submit">Send Request</button>
+  </form>
+
+  <p><strong>Phone:</strong> +27 67 981 3761</p>
+  <p><strong>Email:</strong> tafiraishmael07@gmail.com</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/27679813761" target="_blank">
+  WhatsApp
+</a>
+
+<footer>
+  <p>© 2026 Alistair Home Renovation & Garden Solutions</p>
+</footer>
+
+</body>
+</html>
